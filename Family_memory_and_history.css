@@ -1,0 +1,605 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.NAV {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: stretch;
+    height: 70px;
+    background-color: #000000;
+    font-family: Georgia, serif;
+}
+
+.NAV a {
+    display: block;
+    padding: 0 22px;
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 70px;
+    text-decoration: none;
+}
+
+.NC {
+    background-color: #333333;
+}
+
+.NAV a:hover {
+    background-color: #555555;
+}
+
+.NL {
+    display: flex;
+    flex: 1;
+}
+
+.MM {
+    display: none;
+}
+
+#FTL {
+    margin-left: auto;
+}
+
+#HB {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 600px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+}
+
+#HI {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('Family.JPG');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#HG {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1));
+}
+
+#HC {
+    position: relative;
+    z-index: 1;
+}
+
+#HT {
+    font-family: Georgia, serif;
+    font-size: 72px;
+    margin: 20px 0;
+}
+
+#HD {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 24px;
+    margin: 0;
+}
+
+#TB {
+    background-color: black;
+    color: white;
+}
+
+#TT {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+#TM {
+    padding: 0 20px;
+}
+
+#TTR {
+    position: relative;
+    height: 320px;
+}
+
+#TLN {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #937B64;
+}
+
+#TCS {
+    position: relative;
+    display: flex;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.TEL {
+    display: block;
+    flex: 1;
+    color: white;
+    text-decoration: none;
+}
+
+.TC {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    color: white;
+}
+
+.TC:hover {
+    color: #c8a47e;
+}
+
+.TEY {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.TED {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+.TTY {
+    top: 70px;
+}
+
+.TTD {
+    top: 100px;
+}
+
+.TBY {
+    top: 190px;
+}
+
+.TBD {
+    top: 220px;
+}
+
+#SB {
+    padding: 64px 24px 72px;
+    background: linear-gradient(to bottom, black, #3D2814);
+    color: white;
+}
+
+.SC {
+    margin-top: 40px;
+}
+
+.SL {
+    text-align: left;
+}
+
+.SR {
+    text-align: right;
+}
+
+#GB {
+    padding: 64px 24px 72px;
+    background: linear-gradient(to bottom, #3D2814, #D1C7BC);
+    text-align: center;
+}
+
+#GT {
+    margin: 0 0 32px;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #ffffff;
+}
+
+.GS {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.GST {
+    padding: 0 24px 24px;
+}
+
+.GF {
+    width: 100%;
+    height: 457px;
+    margin: 24px 0 36px;
+    padding: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.GF::-webkit-scrollbar {
+    display: none;
+}
+
+.GT {
+    display: flex;
+    gap: 24px;
+    width: max-content;
+    min-width: 100%;
+    height: 100%;
+    padding: 0 max(0px, calc((100% - 245px) / 2));
+}
+
+.GSL {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    width: min(100vw, 245px);
+    height: 385px;
+    margin: 36px 0;
+    border-radius: 4px;
+    color: inherit;
+    text-decoration: none;
+    scroll-snap-align: center;
+}
+
+.GIO {
+    position: absolute;
+    inset: 0;
+}
+
+.GPI {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.GSL::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    border-radius: 4px;
+    background-image: linear-gradient(0deg, #000 2%, rgba(0, 0, 0, 0.75) 50%, transparent 75%);
+    content: "";
+    opacity: 0;
+}
+
+.GC {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    height: 100%;
+    padding: 36px 0 0;
+    color: #ffffff;
+    text-align: center;
+    z-index: 2;
+}
+
+.GCT {
+    display: block;
+    max-width: 100%;
+    margin: auto 0 16px;
+    padding: 0.35em 0.5em;
+    border-radius: 4px;
+    background-color: #51361A;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.25;
+    text-transform: uppercase;
+}
+
+.GCD {
+    display: block;
+    max-height: 0;
+    margin: 0 0 16px;
+    overflow: hidden;
+    font-size: 24px;
+    line-height: 1.5;
+    opacity: 0;
+}
+
+.GSL:hover::before {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.GSL:hover .GIO {
+    transform: scale(1.05);
+}
+
+.GSL:hover .GCD {
+    max-height: 100%;
+    opacity: 1;
+}
+
+#FOOT {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 32px 8%;
+    background-color: black;
+    color: white;
+    text-align: left;
+}
+
+#FT {
+    width: 100%;
+    order: 1;
+    margin: 0 0 8px;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+#FD {
+    width: 100%;
+    order: 2;
+    margin: 0 0 24px;
+    color: white;
+}
+
+.FH {
+    width: 50%;
+    margin: 0 0 12px;
+    color: #B2A190;
+    font-weight: normal;
+}
+
+.FTX {
+    color: white;
+    line-height: 1.5;
+}
+
+#FCR {
+    order: 3;
+}
+
+#FCO {
+    order: 4;
+}
+
+#FCN {
+    width: 50%;
+    order: 5;
+    margin: 0;
+}
+
+#FCI {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 8px 12px;
+    align-items: start;
+    width: 50%;
+    order: 6;
+}
+
+.FCI {
+    margin: 0;
+}
+
+#FA {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+#FA1 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+#FA2 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#FP {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+#FPN {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+#FE {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+#FEA {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+#FCP {
+    width: 100%;
+    order: 7;
+    margin: 20px 0 0;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .NAV {
+        display: flex;
+        z-index: 10;
+    }
+
+    .NL {
+        display: none;
+    }
+
+    .MM {
+        display: block;
+        margin-left: auto;
+    }
+
+    .MM summary {
+        padding: 0 20px;
+        color: #ffffff;
+        font-size: 18px;
+        line-height: 70px;
+        cursor: pointer;
+    }
+
+    .ML {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        z-index: 11;
+        display: flex;
+        flex-direction: column;
+        min-width: 180px;
+        background-color: #222222;
+    }
+
+    #F1 {
+        display: none;
+    }
+
+    #F2 {
+        display: none;
+    }
+
+    #TM {
+        padding: 0 16px;
+    }
+
+    #SB {
+        padding-top: 24px;
+    }
+
+    #SB .SC:first-child {
+        margin-top: 0;
+    }
+
+    #TTR {
+        height: auto;
+    }
+
+    #TLN {
+        top: 0;
+        bottom: 0;
+        left: 12px;
+        width: 3px;
+        height: auto;
+    }
+
+    #TCS {
+        display: block;
+        height: auto;
+        padding-left: 32px;
+    }
+
+    .TEL {
+        margin: 12px 0;
+    }
+
+    .TEL:last-child {
+        margin-bottom: 0;
+    }
+
+    .TC {
+        height: auto;
+        width: 100%;
+        margin: 0;
+        padding: 18px 0 18px 12px;
+        box-sizing: border-box;
+        background-color: transparent;
+        text-align: left;
+    }
+
+    .TEY {
+        position: static;
+        width: auto;
+        margin-bottom: 4px;
+        text-align: left;
+    }
+
+    .TED {
+        position: static;
+        width: auto;
+        text-align: left;
+    }
+
+    #GB {
+        padding: 48px 16px 56px;
+    }
+
+    .GST {
+        padding: 0 8px 16px;
+    }
+    
+    .GF {
+        height: 500px;
+    }
+
+    .GSL {
+        width: 300px;
+        height: 500px;
+        margin: 10px 0;
+    }
+
+    .GCT {
+        font-size: 20px;
+    }
+
+    .GCD {
+        font-size: 16px;
+    }
+
+    #FOOT {
+        padding: 28px 20px;
+    }
+
+    .FH {
+        width: 100%;
+    }
+
+    #FCO {
+        order: 5;
+    }
+
+    #FCN {
+        width: 100%;
+        order: 4;
+    }
+
+    #FCI {
+        width: 100%;
+        order: 6;
+    }
+}

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Family_tree.css">
+</head>
+<body>
+    <nav class="TN">
+        <a href="Family_memory_and_history.html#HB">Home</a>
+        <div class="TNL">
+            <a href="Family_memory_and_history.html#TB">Timeline</a>
+            <a href="Family_memory_and_history.html#SB">Stories</a>
+            <a href="Family_memory_and_history.html#GB">Gallery</a>
+            <a class="TNC" href="Family_tree.html"><strong>Family Tree</strong></a>
+        </div>
+        <details class="TMM">
+            <summary>Menu</summary>
+            <div class="TML">
+                <a href="Family_memory_and_history.html#TB">Timeline</a>
+                <a href="Family_memory_and_history.html#SB">Stories</a>
+                <a href="Family_memory_and_history.html#GB">Gallery</a>
+                <a href="Family_tree.html">Family Tree</a>
+            </div>
+        </details>
+    </nav>
+
+    <input class="PC" type="radio" name="PersonChoice" id="CM" checked>
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPGF">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPGM">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPA1">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPAH">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPAS">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPAD">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPA2">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CF">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMO">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CCH1">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CCH2">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CCH3">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPU">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPUW">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CPUD">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMGF">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMGM">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMA">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMAH">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMAS1">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMAS2">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMU">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMUW">
+    <input class="PC FC" type="radio" name="PersonChoice" id="CMUD">
+
+    <div class="TP">
+        <aside class="PP">
+            <div id="PB">
+                <details class="DS" name="family-side">
+                    <summary>Father's side</summary>
+                    <div class="FD">
+                        <details class="D GPS" name="dad-side-items">
+                            <summary>Paternal Grandparents</summary>
+                            <div class="FD FS">
+                                <label class="D GPA PL" for="CPGF">Paternal Grandfather</label>
+                                <label class="D GMA PL" for="CPGM">Paternal Grandmother</label>
+                            </div>
+                        </details>
+                        <details class="D A1F" name="dad-side-items">
+                            <summary>Paternal Aunt 1's family</summary>
+                            <div class="FD FS">
+                                <label class="D A1 PL" for="CPA1">Paternal Aunt 1</label>
+                                <label class="D A1H PL" for="CPAH">Aunt 1's Husband</label>
+                                <label class="D A1S PL" for="CPAS">Aunt 1's Son</label>
+                                <label class="D A1D PL" for="CPAD">Aunt 1's Daughter</label>
+                            </div>
+                        </details>
+                        <label class="D A2 PL" for="CPA2">Paternal Aunt 2</label>
+                        <details class="D DF" name="dad-side-items">
+                            <summary>Father's family</summary>
+                            <div class="FD FS">
+                                <label class="D FA PL" for="CF">Father</label>
+                                <label class="M MO PL" for="CMO">Mother</label>
+                                <details class="D CH" name="nuclear-family">
+                                    <summary>Children</summary>
+                                    <div class="FD FS">
+                                        <label class="D C1 PL" for="CCH1">First Child</label>
+                                        <label class="D C2 PL" for="CCH2">Second Child</label>
+                                        <label class="D C3 PL" for="CCH3">Third Child (Me)</label>
+                                    </div>
+                                </details>
+                            </div>
+                        </details>
+                        <details class="D DUF" name="dad-side-items">
+                            <summary>Paternal Uncle's family</summary>
+                            <div class="FD FS">
+                                <label class="D U PL" for="CPU">Paternal Uncle</label>
+                                <label class="D UW PL" for="CPUW">Uncle's Wife</label>
+                                <label class="D UC PL" for="CPUD">Uncle's Daughter</label>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+                <details class="MS" name="family-side">
+                    <summary>Mother's side</summary>
+                    <div class="FD">
+                        <details class="M GPS" name="mom-side-items">
+                            <summary>Maternal Grandparents</summary>
+                            <div class="FD FS">
+                                <label class="M GPA PL" for="CMGF">Maternal Grandfather</label>
+                                <label class="M GMA PL" for="CMGM">Maternal Grandmother</label>
+                            </div>
+                        </details>
+                        <details class="M MAF" name="mom-side-items">
+                            <summary>Maternal Aunt's family</summary>
+                            <div class="FD FS">
+                                <label class="M A PL" for="CMA">Maternal Aunt</label>
+                                <label class="M AU PL" for="CMAH">Maternal Aunt's Husband</label>
+                                <label class="M AC1 PL" for="CMAS1">Maternal Aunt's Son 1</label>
+                                <label class="M AC2 PL" for="CMAS2">Maternal Aunt's Son 2</label>
+                            </div>
+                        </details>
+                        <details class="M MF" name="mom-side-items">
+                            <summary>Mother's family</summary>
+                            <div class="FD FS">
+                                <label class="D FA PL" for="CF">Father</label>
+                                <label class="M MO PL" for="CMO">Mother</label>
+                                <details class="M CH" name="nuclear-family">
+                                    <summary>Children</summary>
+                                    <div class="FD FS">
+                                        <label class="M C1 PL" for="CCH1">First Child</label>
+                                        <label class="M C2 PL" for="CCH2">Second Child</label>
+                                        <label class="M C3 PL" for="CCH3">Third Child (Me)</label>
+                                    </div>
+                                </details>
+                            </div>
+                        </details>
+                        <details class="M MUF" name="mom-side-items">
+                            <summary>Maternal Uncle's family</summary>
+                            <div class="FD FS">
+                                <label class="M U PL" for="CMU">Maternal Uncle</label>
+                                <label class="M UW PL" for="CMUW">Uncle's Wife</label>
+                                <label class="M UC PL" for="CMUD">Uncle's Daughter</label>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+            </div>
+
+            <div class="PI IP1">
+                <img class="PHO" src="person.webp" alt="Person 1">
+                <h1>Relationship with me</h1>
+                <h2>가족관계</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">성함</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">나이 (생년)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">성별</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">추가정보</p></div>
+                </div>
+            </div>
+            <div class="PI IPGF">
+                <h1>Paternal Grandfather</h1>
+                <h2>친할아버지</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박재주</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">96 (1930)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Passed away in 1999.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPGM">
+                <h1>Paternal Grandmother</h1>
+                <h2>친할머니</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">이상순</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">88 (1938)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Passed away in 2021.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPA1">
+                <h1>Paternal Aunt 1</h1>
+                <h2>큰고모</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박은실</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">64 (1962)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">None.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPA1H">
+                <h1>Aunt 1's Husband</h1>
+                <h2>고모부</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">채수석</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">65 (1961)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">None.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPA1S">
+                <h1>Aunt 1's Son</h1>
+                <h2>고종사촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">채우진</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">199? (unknown) - personal information</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Married to a Hong Kong woman.<br>Graduate of Imperial College School of Medicine.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPA1D">
+                <h1>Aunt 1's Daughter</h1>
+                <h2>고종사촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">채지연</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">199? (3?) - personal information</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Married and has one daughter.<br>Her daughter is born in 2025.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPA2">
+                <h1>Paternal Aunt 2</h1>
+                <h2>작은고모</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박은혜</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">61 (1965)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">None.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IFA">
+                <img class="PHO" src="Dad.png" alt="Father">
+                <h1>Father</h1>
+                <h2>아버지</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박인서</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">59 (1967)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Graduate of Inha University College of Medicine.<br>Works as a pathologist in a university hospital.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMO">
+                <img class="PHO" src="Mom.png" alt="Mother">
+                <h1>Mother</h1>
+                <h2>어머니</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박지숙</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">56 (1970)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Speaks standard dialect very well even though she is from Busan.<br>Worked as an English teacher.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IC1">
+                <img class="PHO" src="Bro1.jpeg" alt="Brother1">
+                <h1>First Child</h1>
+                <h2>큰형</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박재영(Jay)</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">23 (2003)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">A pre-med sophomore of Dongguk University College of Medicine.<br>Tallest among brothers.<br>Always indifferent and unmoved.<br>His actual birthday is August 19th, but his celebrated birthday is August 21st.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IC2">
+                <img class="PHO" src="Bro2.jpeg" alt="Brother2">
+                <h1>Second Child</h1>
+                <h2>작은형</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박재우(Joe)</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">22 (2004)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">A sophomore in Department of Computer Science & Engineering, Sogang University.<br>Quiet outside, but talkative at home.<br>Preparing for the veterinary school transfer exam.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IC3">
+                <img class="PHO" src="Me.jpeg" alt="Me">
+                <h1>Third Child (Me)</h1>
+                <h2>나</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박재완(John)</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">14 (2011)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">A freshman in Taejon Christian International School.<br>Known as the "smartest" in his class. (maybe not, who cares)<br>His birthday is coming up on December 16th.<br>The creator of this website.<br>Loves Design class. (You know it, right?)</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPU">
+                <h1>Paternal Uncle</h1>
+                <h2>작은아빠</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박인식</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">56 (1969)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Always kind, generous, supportive, and altruistic to share.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPUW">
+                <h1>Uncle's Wife</h1>
+                <h2>작은엄마</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">송종민</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">53 (1973)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Always kind, generous, supportive, and altruistic to share.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IPUD">
+                <h1>Uncle's Daughter</h1>
+                <h2>사촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박세은</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">11 (2015)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Innocent and smiley.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMGF">
+                <img class="PHO" src="Grandpa.png" alt="Grandfather">
+                <h1>Maternal Grandfather</h1>
+                <h2>외할아버지</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박명조</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">85 (1941)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Always wise and kind, with a wealth of life experience to share.<br>Despite his age, he is still alive and kicking.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMGM">
+                <img class="PHO" src="Grandma.png" alt="Grandmother">
+                <h1>Maternal Grandmother</h1>
+                <h2>외할머니</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">김순득</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">81 (1945)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Always caring and nurturing, with a deep love for her family.<br>She has a wealth of wisdom to share.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMA">
+                <img class="PHO" src="Aunt2.png" alt="Aunt1">
+                <h1>Maternal Aunt</h1>
+                <h2>이모</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박지선</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">57 (1969)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Always supportive and encouraging, with a strong sense of family loyalty.<br>She is energetic and always ready to welcome people.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMAH">
+                <img class="PHO" src="Uncle1.png" alt="Uncle1">
+                <h1>Maternal Aunt's Husband</h1>
+                <h2>이모부</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">이진욱</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">62 (1964)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Always kind and supportive, with a deep love for his family.<br>He is calm, but sometimes make a good joke.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMAS1">
+                <img class="PHO" src="Cousin3.png" alt="Cousin1">
+                <h1>Maternal Aunt's Son 1</h1>
+                <h2>이종사촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">이건영</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">30 (1996)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">Married.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMAS2">
+                <img class="PHO" src="Cousin2.png" alt="Cousin2">
+                <h1>Maternal Aunt's Son 2</h1>
+                <h2>이종사촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">이건호</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">27 (1999)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">None.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMU">
+                <img class="PHO" src="Uncle2.png" alt="Uncle2">
+                <h1>Maternal Uncle</h1>
+                <h2>외삼촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박중근</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">53 (1973)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Male</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">One of the most energetic members of the family.<br>He does a business for shipping mobiles.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMUW">
+                <img class="PHO" src="Aunt1.png" alt="Aunt2">
+                <h1>Uncle's Wife</h1>
+                <h2>외숙모</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박희선</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">51 (1975)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">One of the most energetic members of the family.<br>She likes baking.<br>She laughs a lot.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+            <div class="PI IMUD">
+                <img class="PHO" src="Cousin1.png" alt="Cousin3">
+                <h1>Uncle's Daughter</h1>
+                <h2>외사촌</h2>
+                <div class="IG">
+                    <div><p class="IL">Name</p><p class="IV">박소정</p></div>
+                    <div><p class="IL">Age (Year of Birth)</p><p class="IV">16 (2010)</p></div>
+                    <div><p class="IL">Gender</p><p class="IV">Female</p></div>
+                    <div><p class="IL">Additional Information</p><p class="IV">She is very close to the creator of this website.<br>She is very intelligent.<br>A freshman in Sangsan High School.</p></div>
+                </div>
+                <label class="BF" for="CM">Back to family menu</label>
+            </div>
+        </aside>
+
+        <img class="TI" src="FamilyTree.png" alt="Family Tree">
+    </div>
+</body>
+</html>

@@ -1,0 +1,337 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.TN {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: stretch;
+    height: 70px;
+    background-color: #000000;
+    font-family: Georgia, serif;
+}
+
+.TN a {
+    display: block;
+    padding: 0 22px;
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 70px;
+    text-decoration: none;
+}
+
+.TNC {
+    background-color: #333333;
+}
+
+.TN a:hover {
+    background-color: #555555;
+}
+
+.TNL {
+    display: flex;
+    flex: 1;
+}
+
+.TNC {
+    margin-left: auto;
+}
+
+.TMM {
+    display: none;
+}
+
+.TP {
+    display: grid;
+    grid-template-columns: minmax(0, 40%) minmax(0, 60%);
+    min-height: calc(100vh - 70px);
+}
+
+.PC {
+    position: absolute;
+    left: -10000px;
+}
+
+#PB {
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 20px;
+    display: flex;
+}
+
+.PP {
+    box-sizing: border-box;
+    padding: 32px;
+    border-right: 1px solid #cccccc;
+    text-align: center;
+}
+
+.TI {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: calc(100vh - 70px);
+    object-fit: contain;
+}
+
+.PI {
+    margin: 20px;
+    display: none;
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+
+.PHO {
+    width: 80%;
+    max-width: 300px;
+    aspect-ratio: 1;
+    border: 1px solid #999999;
+    object-fit: cover;
+}
+
+.PI h1 {
+    margin: 20px 0 8px;
+    font-family: Georgia, serif;
+}
+
+.PI h2 {
+    margin: 0 0 16px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.IG {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+    margin: 0;
+    text-align: left;
+}
+
+.IG > div {
+    min-width: 0;
+    padding: 10px;
+}
+
+.IG .IL {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.IG .IV {
+    margin: 6px 0 0;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.IG > div:last-child {
+    grid-column: 1 / -1;
+}
+
+.BF {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 12px;
+    border: 1px solid #999999;
+    cursor: pointer;
+}
+
+.FC:checked ~ .TP #PB {
+    display: none;
+}
+
+#CM:checked ~ .TP .IP1,
+#CPGF:checked ~ .TP .IPGF,
+#CPGM:checked ~ .TP .IPGM,
+#CPA1:checked ~ .TP .IPA1,
+#CPAH:checked ~ .TP .IPA1H,
+#CPAS:checked ~ .TP .IPA1S,
+#CPAD:checked ~ .TP .IPA1D,
+#CPA2:checked ~ .TP .IPA2,
+#CF:checked ~ .TP .IFA,
+#CMO:checked ~ .TP .IMO,
+#CCH1:checked ~ .TP .IC1,
+#CCH2:checked ~ .TP .IC2,
+#CCH3:checked ~ .TP .IC3,
+#CPU:checked ~ .TP .IPU,
+#CPUW:checked ~ .TP .IPUW,
+#CPUD:checked ~ .TP .IPUD,
+#CMGF:checked ~ .TP .IMGF,
+#CMGM:checked ~ .TP .IMGM,
+#CMA:checked ~ .TP .IMA,
+#CMAH:checked ~ .TP .IMAH,
+#CMAS1:checked ~ .TP .IMAS1,
+#CMA1W:checked ~ .TP .IMA1W,
+#CMAS2:checked ~ .TP .IMAS2,
+#CMU:checked ~ .TP .IMU,
+#CMUW:checked ~ .TP .IMUW,
+#CMUD:checked ~ .TP .IMUD {
+    display: grid;
+}
+
+.DS, .MS {
+    position: relative;
+    display: block;
+    flex: 1 1 0;
+    box-sizing: border-box;
+    min-width: 0;
+    background-color: #222222;
+}
+
+.DS summary, .MS summary {
+    padding: 0 8px;
+    color: white;
+    font-size: 16px;
+    line-height: 70px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.FD {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 2;
+    width: max-content;
+    min-width: 180px;
+}
+
+.FS {
+    top: 0;
+    left: 100%;
+}
+
+.D, .M {
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 180px;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.D summary, .M summary {
+    padding: 8px 12px;
+    color: white;
+    font-size: 16px;
+    line-height: 1.4;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.PL {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px 12px 8px 28px;
+    border: 0;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: left;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    #PB {
+        flex-direction: column;
+    }
+
+    .DS, .MS {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .FD {
+        position: static;
+        top: auto;
+        left: auto;
+        width: auto;
+        min-width: 0;
+        background-color: #ffffff;
+    }
+
+    .FS {
+        box-sizing: border-box;
+        padding-left: 12px;
+    }
+
+    .TNL {
+        display: none;
+    }
+
+    .TMM {
+        display: block;
+        margin-left: auto;
+    }
+
+    .TMM summary {
+        padding: 0 20px;
+        color: #ffffff;
+        font-size: 18px;
+        line-height: 70px;
+        cursor: pointer;
+    }
+
+    .TML {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        min-width: 180px;
+        background-color: #222222;
+    }
+
+    .TP {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .TI {
+        height: auto;
+        min-height: 0;
+    }
+
+    .PP {
+        order: 2;
+        padding: 24px;
+        border-top: 1px solid #cccccc;
+        border-right: 0;
+        text-align: left;
+    }
+
+    .PI {
+        grid-template-columns: 35% 1fr;
+        column-gap: 16px;
+        justify-items: stretch;
+        text-align: left;
+    }
+
+    .PHO {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        width: 100%;
+        max-width: none;
+    }
+
+    .PI h1 {
+        margin: 0 0 8px;
+        grid-column: 2;
+    }
+
+    .PI h2 {
+        margin: 0 0 12px;
+        grid-column: 2;
+    }
+
+    .PI .IG {
+        grid-column: 1 / -1;
+    }
+
+}
